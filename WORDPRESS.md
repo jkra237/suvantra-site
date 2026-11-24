@@ -373,6 +373,11 @@ im Code-Editor komplett durch die neue Fassung aus `wp-bloecke/10-en-rewrite-pdf
 `12-de-rewrite-pdf.txt` ersetzen und aktualisieren. Neu erzeugen lassen sich die Bilder mit
 `node pdf-editor/scripts/store-shots/web-bilder.mjs` (Entwicklungs-App muss laufen).
 
+**Nachtrag 2026-11-24 – Version 1.0.2:** Texte ergänzt (Formulare ausfüllen, Drucken, PDFs mit Passwort,
+verschiebbarer Text, Japanisch / acht Sprachen). Bei beiden Rewrite-PDF-Seiten den Inhalt im Code-Editor
+komplett durch `wp-bloecke/10-en-rewrite-pdf.txt` bzw. `12-de-rewrite-pdf.txt` ersetzen und aktualisieren.
+Kein FTP-Upload nötig.
+
 Danach in **Design → Menüs** in beiden Menüs (DE und EN) den Eintrag „Rewrite PDF“
 neben „PureQuill Writer“ ergänzen. Die Akzentfarbe kommt von selbst: Das Theme setzt
 aus der Adresse die Klasse `p-rewrite-pdf`, und site.css färbt sie cyan.
