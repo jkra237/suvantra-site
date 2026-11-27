@@ -1,11 +1,11 @@
 ================================================================
 PureQuill Writer — Store-Texte, Feld für Feld
-Stand 2026-10-28 (1.5.0) · Beschreibung, Kurzbeschreibung und 10 Features
-neu: offline und kostenlos vorn, Werkzeuge für Autoren als Alleinstellung
+Stand 2026-11-27 (1.7.1) · Beschreibung, Kurzbeschreibung und 10 Features neu:
+Profi-Writer offline vorn, dann Word, Autoren, Datenschutz, kostenlos zuletzt; Türkisch neu
 ================================================================
 
 Partner Center: Produkt › Store-Angebot › <Sprache>
-Die sieben Sprachen einzeln anlegen, jeweils dieselben Felder.
+Die acht Sprachen einzeln anlegen (Türkisch seit 1.7.1 neu anlegen), jeweils dieselben Felder.
 
 Feldgrenzen (Partner Center):
   Beschreibung        max. 10.000 Zeichen   Pflicht
@@ -23,7 +23,7 @@ GILT FÜR ALLE SPRACHEN GLEICH
 Kategorie                Produktivität
 Unterkategorie           Notizen & Textverarbeitung
 Märkte                   alle
-Produktsprachen          de-DE, en-US, fr-FR, es-ES, it-IT, pl-PL, pt-BR
+Produktsprachen          de-DE, en-US, fr-FR, es-ES, it-IT, pl-PL, pt-BR, tr-TR
 Preis                    kostenlos
 
 Support-Kontakt          support@suvantra.eu
@@ -41,7 +41,7 @@ Fragebogen zur Datenerhebung
   → „Keine Erhebung personenbezogener Daten" ankreuzen.
   Kein Konto, keine Anmeldung, keine Telemetrie, keine Absturzberichte,
   kein Tracking, keine Werbekennung. Die einzige Netzverbindung ist der
-  einmalige Abruf des deutschen Wörterbuchs von suvantra.eu; dabei geht
+  einmalige Abruf des deutschen und des türkischen Wörterbuchs von suvantra.eu; dabei geht
   wie bei jedem Seitenaufruf die IP-Adresse an den Server, sonst nichts.
   Das ist keine Datenerhebung im Sinn des Fragebogens, steht aber in der
   Datenschutzerklärung — deshalb ist es unten in jeder Sprache im
@@ -62,40 +62,36 @@ DEUTSCH  (de-DE)
 
 --- Beschreibung ---------------------------------------------
 
-PureQuill Writer ist ein kostenloses Schreibprogramm, das komplett offline arbeitet. Kein Konto, kein Abo, keine Cloud: Deine Texte bleiben auf deinem Rechner. Es öffnet und speichert Word-Dateien mit hoher Kompatibilität: Seiten, Tabellen, Fußnoten, Kopf- und Fußzeilen bleiben erhalten.
+PureQuill Writer ist ein professionelles Schreibprogramm, das komplett offline arbeitet. Du schreibst auf echten Seiten, so wie sie aus dem Drucker kommen: mit Seitenformat, Kopf- und Fußzeilen, Fußnoten, Inhaltsverzeichnis und Silbentrennung.
 
-Gemacht für alle, die lange Texte schreiben: Roman, Abschlussarbeit, Bericht. Dafür bringt PureQuill Werkzeuge mit, die gewöhnliche Textverarbeitungen nicht haben: eine Leiste, die Wortwiederholungen zeigt, ein Schreibziel mit Wortzählung und eine Textbereinigung für doppelte Leerzeichen und leere Absätze. Dazu kommt eine Rechtschreibprüfung in sieben Sprachen.
+Word-Dateien öffnet und speichert es mit hoher Kompatibilität: Seiten, Tabellen, Fußnoten, Kopf- und Fußzeilen bleiben erhalten. OpenDocument (ODT) und RTF liest und schreibt es ebenso.
 
-Notizen heftest du direkt an Textstellen, Kommentare aus Word kommen als Notizen mit. Ein Glossar hält Namen und Begriffe neben dem Text bereit.
+Gemacht für alle, die lange Texte schreiben: Roman, Abschlussarbeit, Bericht. Dafür bringt PureQuill Werkzeuge mit, die gewöhnliche Textverarbeitungen nicht haben: eine Leiste, die Wortwiederholungen zeigt, ein Schreibziel mit Wortzählung und eine Textbereinigung für doppelte Leerzeichen und leere Absätze. Notizen heftest du direkt an Textstellen, Kommentare aus Word kommen als Notizen mit, und ein Glossar hält Namen und Begriffe neben dem Text bereit. Die Rechtschreibprüfung kennt acht Sprachen.
 
-Richte dir deinen Schreibplatz ein: 18 Farbschemata, Fokusmodus und Leseansicht.
+Fertige Texte speicherst du als Word-Datei, als PDF oder als EPUB für E-Reader. Gesichert wird laufend, mit Zwischenständen und einer Zeitmaschine, die jede frühere Fassung zurückholt. Richte dir deinen Schreibplatz ein: 18 Farbschemata, Fokusmodus und Leseansicht.
 
-Fertige Texte speicherst du als Word-Datei, als PDF oder als EPUB für E-Reader. Gesichert wird laufend, mit Zwischenständen und Versionsverlauf.
+Deine Texte bleiben auf deinem Rechner. Kein Konto, keine Cloud, keine Werbung, und es werden keine Daten über dich gesammelt. Sechs Wörterbücher liegen im Programm; das deutsche und das türkische werden beim ersten Gebrauch einmalig von suvantra.eu geladen und bleiben danach auf dem Rechner.
 
-Keine Werbung, und es werden keine Daten über dich gesammelt. Sechs Wörterbücher liegen im Programm. Das deutsche wird aus Lizenzgründen beim ersten Gebrauch einmalig von suvantra.eu geladen und bleibt danach auf dem Rechner.
-
-Diese Fassung von PureQuill Writer ist kostenlos und bleibt kostenlos. Kein Testzeitraum, kein Ablaufdatum, keine Funktion hinter einer Bezahlschranke.
-
-Wenn sie dir hilft, helfen uns zwei Dinge zurück: eine Bewertung hier im Store und ein Hinweis an jemanden, der schreibt. Eine kostenpflichtige Pro-Fassung ist als eigenes Programm geplant — diese hier bleibt, wie sie ist. Alles zu PureQuill Writer findest du auf suvantra.eu.
+PureQuill Writer ist kostenlos, ohne Abo und ohne Testzeitraum. Wenn es dir hilft, freuen wir uns über eine Bewertung hier im Store. Alles zu PureQuill Writer findest du auf suvantra.eu.
 
 
 --- Kurzbeschreibung -----------------------------------------
 
-Kostenloses Schreibprogramm, das komplett offline arbeitet. Öffnet und speichert Word-Dateien mit hoher Kompatibilität, mit Werkzeugen für Autoren (Wortwiederholungen, Schreibziel, Textbereinigung) und Rechtschreibprüfung in sieben Sprachen. Kein Konto, kein Abo.
+Professionelles Schreibprogramm, das komplett offline arbeitet. Öffnet und speichert Word-Dateien mit hoher Kompatibilität, mit Werkzeugen für Autoren (Wortwiederholungen, Schreibziel, Textbereinigung), Silbentrennung und Rechtschreibprüfung in acht Sprachen. Kein Konto, kostenlos.
 
 
 --- Produktfeatures (je eine Zeile) --------------------------
 
-Kostenlos und komplett offline: kein Konto, kein Abo, keine Cloud. Deine Texte bleiben auf deinem Rechner.
+Professionelles Schreiben, komplett offline: echte Seiten mit Kopf- und Fußzeilen, Fußnoten, Inhaltsverzeichnis und Silbentrennung.
 Öffnet und speichert Word-Dateien (DOCX, DOC) mit hoher Kompatibilität: Seiten, Tabellen, Fußnoten, Kopf- und Fußzeilen bleiben erhalten.
 Werkzeuge für Autoren: Wortwiederholungen finden, Schreibziel mit Wortzählung, Text bereinigen.
-Rechtschreibprüfung in sieben Sprachen, mit eigenem Wörterbuch.
 Notizen direkt an Textstellen heften. Kommentare aus Word kommen als Notizen mit, dazu ein Glossar neben dem Text.
-18 Farbschemata, Fokusmodus und Leseansicht: Richte dir deinen Schreibplatz ein.
-Automatisches Sichern mit Zwischenständen und Versionsverlauf.
+Rechtschreibprüfung und Silbentrennung in acht Sprachen, mit eigenem Wörterbuch.
+Automatisches Sichern mit Zwischenständen und Zeitmaschine.
 Als PDF speichern oder als EPUB für E-Reader, mit E-Book-Assistent.
-Tabellen mit Vorlagen, Inhaltsverzeichnis und eigene Kopf- und Fußzeilen.
-Auch OpenDocument (ODT) und RTF; Oberfläche und Hilfe in sieben Sprachen.
+Deine Texte bleiben auf deinem Rechner: kein Konto, keine Cloud, keine Werbung.
+18 Farbschemata, Fokusmodus und Leseansicht: Richte dir deinen Schreibplatz ein.
+Auch OpenDocument (ODT) und RTF; Oberfläche und Hilfe in acht Sprachen. Kostenlos, ohne Abo.
 
 
 --- Suchbegriffe ---------------------------------------------
@@ -135,40 +131,36 @@ ENGLISH  (en-US)
 
 --- Description ----------------------------------------------
 
-PureQuill Writer is a free word processor that works completely offline. No account, no subscription, no cloud: your writing stays on your computer. It opens and saves Word files with high compatibility: pages, tables, footnotes, headers and footers stay intact.
+PureQuill Writer is a professional word processor that works completely offline. You write on real pages, just as they come out of the printer: with page setup, headers and footers, footnotes, a table of contents and hyphenation.
 
-Made for anyone who writes at length: a novel, a thesis, a report. For that, PureQuill brings tools ordinary word processors don't have: a panel that shows repeated words, a word goal with word count, and a clean-up for double spaces and empty paragraphs. Plus spell checking in seven languages.
+It opens and saves Word files with high compatibility: pages, tables, footnotes, headers and footers stay intact. It reads and writes OpenDocument (ODT) and RTF as well.
 
-You pin notes directly to passages of text, and comments from Word come in as notes. A glossary keeps names and terms beside the text.
+Made for anyone who writes at length: a novel, a thesis, a report. For that, PureQuill brings tools ordinary word processors don't have: a panel that shows repeated words, a word goal with word count, and a clean-up for double spaces and empty paragraphs. You pin notes directly to passages of text, comments from Word come in as notes, and a glossary keeps names and terms beside the text. Spell checking covers eight languages.
 
-Make your writing space your own: 18 colour schemes, focus mode and reading view.
+Save finished work as a Word file, as PDF or as EPUB for e-readers. Your work is saved continuously, with snapshots and a time machine that brings back any earlier version. Make your writing space your own: 18 colour schemes, focus mode and reading view.
 
-Save finished work as a Word file, as PDF or as EPUB for e-readers. Your work is saved continuously, with snapshots and a version history.
+Your writing stays on your computer. No account, no cloud, no ads, and no data is collected about you. Six dictionaries ship with the app; the German and Turkish ones are downloaded once from suvantra.eu on first use and stay on your computer afterwards.
 
-No ads, and no data is collected about you. Six dictionaries ship with the app. For licensing reasons, the German one is downloaded once from suvantra.eu on first use and stays on your computer afterwards.
-
-This version of PureQuill Writer is free, and it stays free. No trial period, no expiry, no feature held back behind a payment.
-
-If it helps you, two things help us back: a review here in the Store, and telling someone who writes. A paid Pro edition is planned as a separate app — this one stays as it is. Everything about PureQuill Writer is at suvantra.eu.
+PureQuill Writer is free, with no subscription and no trial period. If it helps you, a review here in the Store means a lot to us. Everything about PureQuill Writer is at suvantra.eu.
 
 
 --- Short description ----------------------------------------
 
-Free word processor that works completely offline. Opens and saves Word files with high compatibility, with tools for writers (repeated words, word goal, text clean-up) and spell checking in seven languages. No account, no subscription.
+Professional word processor that works completely offline. Opens and saves Word files with high compatibility, with tools for writers (repeated words, word goal, text clean-up), hyphenation and spell checking in eight languages. No account, free.
 
 
 --- Product features -----------------------------------------
 
-Free and completely offline: no account, no subscription, no cloud. Your writing stays on your computer.
+Professional writing, completely offline: real pages with headers and footers, footnotes, table of contents and hyphenation.
 Opens and saves Word files (DOCX, DOC) with high compatibility: pages, tables, footnotes, headers and footers stay intact.
 Tools for writers: find repeated words, word goal with word count, text clean-up.
-Spell checking in seven languages, with your own dictionary.
 Pin notes directly to passages of text. Comments from Word come in as notes, plus a glossary beside the text.
-18 colour schemes, focus mode and reading view: make your writing space your own.
-Automatic saving with snapshots and version history.
+Spell checking and hyphenation in eight languages, with your own dictionary.
+Automatic saving with snapshots and a time machine.
 Save as PDF or as EPUB for e-readers, with an e-book assistant.
-Tables with styles, table of contents and custom headers and footers.
-Also OpenDocument (ODT) and RTF; interface and help in seven languages.
+Your writing stays on your computer: no account, no cloud, no ads.
+18 colour schemes, focus mode and reading view: make your writing space your own.
+Also OpenDocument (ODT) and RTF; interface and help in eight languages. Free, no subscription.
 
 
 --- Search terms ---------------------------------------------
@@ -208,40 +200,36 @@ FRANÇAIS  (fr-FR)
 
 --- Description ----------------------------------------------
 
-PureQuill Writer est un traitement de texte gratuit qui fonctionne entièrement hors ligne. Pas de compte, pas d’abonnement, pas de cloud : vos textes restent sur votre ordinateur. Il ouvre et enregistre les fichiers Word avec une grande compatibilité : pages, tableaux, notes de bas de page, en-têtes et pieds de page sont conservés.
+PureQuill Writer est un traitement de texte professionnel qui fonctionne entièrement hors ligne. Vous écrivez sur de vraies pages, telles qu’elles sortent de l’imprimante : avec mise en page, en-têtes et pieds de page, notes de bas de page, table des matières et césure.
 
-Conçu pour tous ceux qui écrivent des textes longs : roman, mémoire, rapport. Pour cela, PureQuill apporte des outils que les traitements de texte ordinaires n’ont pas : un panneau qui montre les répétitions de mots, un objectif d’écriture avec décompte des mots et un nettoyage des espaces doubles et des paragraphes vides. S’y ajoute un correcteur orthographique en sept langues.
+Il ouvre et enregistre les fichiers Word avec une haute compatibilité : pages, tableaux, notes de bas de page, en-têtes et pieds de page sont conservés. Il lit et écrit aussi l’OpenDocument (ODT) et le RTF.
 
-Vous attachez des notes directement à des passages du texte, et les commentaires de Word arrivent sous forme de notes. Un glossaire garde les noms et les termes à côté du texte.
+Conçu pour tous ceux qui écrivent des textes longs : roman, mémoire, rapport. PureQuill apporte pour cela des outils que les traitements de texte ordinaires n’ont pas : un panneau qui montre les répétitions, un objectif d’écriture avec compteur de mots et un nettoyage des doubles espaces et des paragraphes vides. Vous épinglez des notes directement à des passages du texte, les commentaires de Word arrivent sous forme de notes, et un glossaire garde les noms et les termes à côté du texte. Le correcteur orthographique connaît huit langues.
 
-Aménagez votre espace d’écriture : 18 jeux de couleurs, mode concentration et vue lecture.
+Enregistrez vos textes terminés en fichier Word, en PDF ou en EPUB pour liseuses. Votre travail est sauvegardé en continu, avec des versions intermédiaires et une machine à remonter le temps qui restaure n’importe quelle version antérieure. Aménagez votre espace d’écriture : 18 jeux de couleurs, mode focus et mode lecture.
 
-Enregistrez vos textes terminés en fichier Word, en PDF ou en EPUB pour liseuses. L’enregistrement est continu, avec des versions intermédiaires et un historique.
+Vos textes restent sur votre ordinateur. Pas de compte, pas de cloud, pas de publicité, et aucune donnée vous concernant n’est collectée. Six dictionnaires sont fournis avec l’application ; les dictionnaires allemand et turc sont téléchargés une seule fois depuis suvantra.eu à la première utilisation, puis restent sur votre ordinateur.
 
-Pas de publicité, et aucune donnée n’est collectée sur vous. Six dictionnaires sont inclus. Pour des raisons de licence, le dictionnaire allemand est téléchargé une seule fois depuis suvantra.eu lors de sa première utilisation, puis reste sur votre ordinateur.
-
-Cette version de PureQuill Writer est gratuite et le restera. Pas de période d'essai, pas de date d'expiration, aucune fonction réservée à un paiement.
-
-Si elle vous est utile, deux choses nous aident en retour : un avis ici dans le Store, et un mot à quelqu'un qui écrit. Une édition Pro payante est prévue sous forme d'application distincte — celle-ci reste telle quelle. Tout sur PureQuill Writer se trouve sur suvantra.eu.
+PureQuill Writer est gratuit, sans abonnement et sans période d’essai. S’il vous est utile, un avis ici dans le Store nous fait très plaisir. Tout sur PureQuill Writer se trouve sur suvantra.eu.
 
 
 --- Description courte ---------------------------------------
 
-Traitement de texte gratuit qui fonctionne entièrement hors ligne. Ouvre et enregistre les fichiers Word avec une grande compatibilité, avec des outils pour auteurs (répétitions, objectif d’écriture, nettoyage du texte) et un correcteur en sept langues. Sans compte, sans abonnement.
+Traitement de texte professionnel qui fonctionne entièrement hors ligne. Ouvre et enregistre les fichiers Word avec une haute compatibilité, avec des outils pour auteurs (répétitions, objectif d’écriture, nettoyage du texte), la césure et un correcteur en huit langues. Sans compte, gratuit.
 
 
 --- Fonctionnalités ------------------------------------------
 
-Gratuit et entièrement hors ligne : pas de compte, pas d’abonnement, pas de cloud. Vos textes restent sur votre ordinateur.
-Ouvre et enregistre les fichiers Word (DOCX, DOC) avec une grande compatibilité : pages, tableaux, notes, en-têtes et pieds de page conservés.
-Outils pour auteurs : trouver les répétitions de mots, objectif d’écriture avec décompte, nettoyage du texte.
-Correcteur orthographique en sept langues, avec votre propre dictionnaire.
-Attachez des notes à des passages du texte. Les commentaires de Word arrivent en notes, avec un glossaire à côté du texte.
-18 jeux de couleurs, mode concentration et vue lecture : aménagez votre espace d’écriture.
-Enregistrement automatique avec versions intermédiaires et historique.
-Enregistrer en PDF ou en EPUB pour liseuses, avec un assistant e-book.
-Tableaux avec styles, table des matières, en-têtes et pieds de page personnalisés.
-Aussi OpenDocument (ODT) et RTF ; interface et aide en sept langues.
+Écriture professionnelle, entièrement hors ligne : vraies pages avec en-têtes et pieds de page, notes, table des matières et césure.
+Ouvre et enregistre les fichiers Word (DOCX, DOC) avec une haute compatibilité : pages, tableaux, notes, en-têtes et pieds de page conservés.
+Outils pour auteurs : repérer les répétitions, objectif d’écriture avec compteur de mots, nettoyage du texte.
+Épinglez des notes directement à des passages du texte. Les commentaires de Word arrivent en notes, plus un glossaire à côté du texte.
+Correcteur orthographique et césure en huit langues, avec votre propre dictionnaire.
+Sauvegarde automatique avec versions intermédiaires et machine à remonter le temps.
+Enregistrer en PDF ou en EPUB pour liseuses, avec un assistant livre numérique.
+Vos textes restent sur votre ordinateur : pas de compte, pas de cloud, pas de publicité.
+18 jeux de couleurs, mode focus et mode lecture : aménagez votre espace d’écriture.
+Aussi OpenDocument (ODT) et RTF ; interface et aide en huit langues. Gratuit, sans abonnement.
 
 
 --- Termes de recherche --------------------------------------
@@ -273,40 +261,36 @@ ESPAÑOL  (es-ES)
 
 --- Descripción ----------------------------------------------
 
-PureQuill Writer es un procesador de textos gratuito que funciona totalmente sin conexión. Sin cuenta, sin suscripción, sin nube: tus textos se quedan en tu ordenador. Abre y guarda archivos de Word con alta compatibilidad: páginas, tablas, notas al pie, encabezados y pies de página se conservan.
+PureQuill Writer es un procesador de textos profesional que funciona completamente sin conexión. Escribes en páginas reales, tal como salen de la impresora: con formato de página, encabezados y pies de página, notas al pie, índice y división silábica.
 
-Pensado para quien escribe textos largos: novela, trabajo de fin de grado, informe. Para ello, PureQuill trae herramientas que los procesadores de texto habituales no tienen: un panel que muestra las palabras repetidas, un objetivo de escritura con recuento de palabras y una limpieza de espacios dobles y párrafos vacíos. Además, corrección ortográfica en siete idiomas.
+Abre y guarda archivos de Word con alta compatibilidad: páginas, tablas, notas al pie, encabezados y pies de página se conservan. También lee y escribe OpenDocument (ODT) y RTF.
 
-Fijas notas directamente en pasajes del texto, y los comentarios de Word llegan como notas. Un glosario mantiene nombres y términos junto al texto.
+Pensado para quien escribe textos largos: una novela, una tesis, un informe. Para ello, PureQuill trae herramientas que los procesadores de textos corrientes no tienen: un panel que muestra las palabras repetidas, un objetivo de escritura con recuento de palabras y una limpieza de espacios dobles y párrafos vacíos. Fijas notas directamente a pasajes del texto, los comentarios de Word llegan como notas y un glosario mantiene nombres y términos junto al texto. El corrector ortográfico conoce ocho idiomas.
 
-Prepara tu espacio de escritura: 18 combinaciones de colores, modo concentración y vista de lectura.
+Guarda los textos terminados como archivo de Word, como PDF o como EPUB para lectores electrónicos. Tu trabajo se guarda de forma continua, con versiones intermedias y una máquina del tiempo que recupera cualquier versión anterior. Configura tu espacio de escritura: 18 esquemas de color, modo enfoque y vista de lectura.
 
-Guarda tus textos terminados como archivo de Word, en PDF o en EPUB para lectores electrónicos. Todo se guarda de forma continua, con versiones intermedias e historial.
+Tus textos se quedan en tu ordenador. Sin cuenta, sin nube, sin publicidad, y no se recopilan datos sobre ti. Seis diccionarios vienen con la aplicación; el alemán y el turco se descargan una sola vez de suvantra.eu en el primer uso y después se quedan en tu ordenador.
 
-Sin publicidad, y no se recopila ningún dato sobre ti. Seis diccionarios vienen incluidos. Por motivos de licencia, el alemán se descarga una sola vez desde suvantra.eu la primera vez que se usa y luego se queda en tu ordenador.
-
-Esta versión de PureQuill Writer es gratuita y seguirá siéndolo. Sin periodo de prueba, sin fecha de caducidad, sin funciones detrás de un pago.
-
-Si te resulta útil, dos cosas nos ayudan a nosotros: una reseña aquí en la Store y contárselo a alguien que escriba. Está prevista una edición Pro de pago como aplicación aparte; esta se queda tal cual. Todo sobre PureQuill Writer está en suvantra.eu.
+PureQuill Writer es gratuito, sin suscripción y sin periodo de prueba. Si te resulta útil, nos alegrará mucho una valoración aquí en la Store. Todo sobre PureQuill Writer está en suvantra.eu.
 
 
 --- Descripción corta ----------------------------------------
 
-Procesador de textos gratuito que funciona totalmente sin conexión. Abre y guarda archivos de Word con alta compatibilidad, con herramientas para autores (palabras repetidas, objetivo de escritura, limpieza del texto) y corrección ortográfica en siete idiomas. Sin cuenta ni suscripción.
+Procesador de textos profesional que funciona completamente sin conexión. Abre y guarda archivos de Word con alta compatibilidad, con herramientas para autores (palabras repetidas, objetivo de escritura, limpieza del texto), división silábica y corrector en ocho idiomas. Sin cuenta, gratuito.
 
 
 --- Características ------------------------------------------
 
-Gratis y totalmente sin conexión: sin cuenta, sin suscripción, sin nube. Tus textos se quedan en tu ordenador.
-Abre y guarda archivos de Word (DOCX, DOC) con alta compatibilidad: páginas, tablas, notas al pie, encabezados y pies de página se conservan.
+Escritura profesional, completamente sin conexión: páginas reales con encabezados y pies, notas al pie, índice y división silábica.
+Abre y guarda archivos de Word (DOCX, DOC) con alta compatibilidad: páginas, tablas, notas al pie, encabezados y pies se conservan.
 Herramientas para autores: encontrar palabras repetidas, objetivo de escritura con recuento de palabras, limpiar el texto.
-Corrección ortográfica en siete idiomas, con tu propio diccionario.
-Fija notas en pasajes del texto. Los comentarios de Word llegan como notas, y hay un glosario junto al texto.
-18 combinaciones de colores, modo concentración y vista de lectura: prepara tu espacio de escritura.
-Guardado automático con versiones intermedias e historial.
-Guardar en PDF o en EPUB para lectores electrónicos, con asistente de e-book.
-Tablas con estilos, índice de contenido y encabezados y pies de página propios.
-También OpenDocument (ODT) y RTF; interfaz y ayuda en siete idiomas.
+Fija notas directamente a pasajes del texto. Los comentarios de Word llegan como notas, además de un glosario junto al texto.
+Corrector ortográfico y división silábica en ocho idiomas, con tu propio diccionario.
+Guardado automático con versiones intermedias y máquina del tiempo.
+Guardar como PDF o como EPUB para lectores electrónicos, con asistente de libro electrónico.
+Tus textos se quedan en tu ordenador: sin cuenta, sin nube, sin publicidad.
+18 esquemas de color, modo enfoque y vista de lectura: configura tu espacio de escritura.
+También OpenDocument (ODT) y RTF; interfaz y ayuda en ocho idiomas. Gratuito, sin suscripción.
 
 
 --- Términos de búsqueda -------------------------------------
@@ -338,40 +322,36 @@ ITALIANO  (it-IT)
 
 --- Descrizione ----------------------------------------------
 
-PureQuill Writer è un programma di scrittura gratuito che funziona completamente offline. Nessun account, nessun abbonamento, nessun cloud: i tuoi testi restano sul tuo computer. Apre e salva i file Word con alta compatibilità: pagine, tabelle, note a piè di pagina, intestazioni e piè di pagina restano intatti.
+PureQuill Writer è un programma di videoscrittura professionale che funziona completamente offline. Scrivi su pagine vere, proprio come escono dalla stampante: con formato pagina, intestazioni e piè di pagina, note a piè di pagina, sommario e sillabazione.
 
-Pensato per chi scrive testi lunghi: romanzo, tesi, relazione. Per questo PureQuill offre strumenti che i comuni programmi di videoscrittura non hanno: un pannello che mostra le parole ripetute, un obiettivo di scrittura con conteggio delle parole e una pulizia di spazi doppi e paragrafi vuoti. In più, il controllo ortografico in sette lingue.
+Apre e salva file Word con un’elevata compatibilità: pagine, tabelle, note a piè di pagina, intestazioni e piè di pagina restano intatti. Legge e scrive anche OpenDocument (ODT) e RTF.
 
-Attacchi le note direttamente ai passaggi del testo, e i commenti di Word arrivano come note. Un glossario tiene nomi e termini accanto al testo.
+Pensato per chi scrive testi lunghi: un romanzo, una tesi, una relazione. Per questo PureQuill offre strumenti che i comuni programmi di videoscrittura non hanno: un pannello che mostra le parole ripetute, un obiettivo di scrittura con conteggio delle parole e una pulizia per spazi doppi e paragrafi vuoti. Fissi le note direttamente a passi del testo, i commenti di Word arrivano come note e un glossario tiene nomi e termini accanto al testo. Il controllo ortografico conosce otto lingue.
 
-Crea il tuo spazio di scrittura: 18 combinazioni di colori, modalità concentrazione e vista lettura.
+Salva i testi finiti come file Word, come PDF o come EPUB per e-reader. Il lavoro viene salvato di continuo, con versioni intermedie e una macchina del tempo che ripristina qualsiasi versione precedente. Crea il tuo spazio di scrittura: 18 combinazioni di colori, modalità concentrazione e vista lettura.
 
-Salva i testi finiti come file Word, in PDF o in EPUB per e-reader. Il salvataggio è continuo, con versioni intermedie e cronologia.
+I tuoi testi restano sul tuo computer. Nessun account, nessun cloud, nessuna pubblicità, e non viene raccolto alcun dato su di te. Sei dizionari sono inclusi nell’app; quelli tedesco e turco vengono scaricati una sola volta da suvantra.eu al primo utilizzo e poi restano sul tuo computer.
 
-Nessuna pubblicità, e nessun dato viene raccolto su di te. Sei dizionari sono inclusi. Per motivi di licenza, quello tedesco viene scaricato una sola volta da suvantra.eu al primo utilizzo e poi resta sul tuo computer.
-
-Questa versione di PureQuill Writer è gratuita e resta gratuita. Nessun periodo di prova, nessuna scadenza, nessuna funzione dietro un pagamento.
-
-Se ti è utile, due cose aiutano noi: una recensione qui nello Store e una parola a chi scrive. È prevista un'edizione Pro a pagamento come applicazione separata — questa resta com'è. Tutto su PureQuill Writer si trova su suvantra.eu.
+PureQuill Writer è gratuito, senza abbonamento e senza periodo di prova. Se ti è utile, una recensione qui nello Store ci fa molto piacere. Tutto su PureQuill Writer è su suvantra.eu.
 
 
 --- Descrizione breve ----------------------------------------
 
-Programma di scrittura gratuito che funziona completamente offline. Apre e salva i file Word con alta compatibilità, con strumenti per autori (parole ripetute, obiettivo di scrittura, pulizia del testo) e controllo ortografico in sette lingue. Senza account, senza abbonamento.
+Programma di videoscrittura professionale che funziona completamente offline. Apre e salva file Word con un’elevata compatibilità, con strumenti per autori (parole ripetute, obiettivo di scrittura, pulizia del testo), sillabazione e controllo ortografico in otto lingue. Senza account, gratuito.
 
 
 --- Caratteristiche ------------------------------------------
 
-Gratuito e completamente offline: nessun account, nessun abbonamento, nessun cloud. I tuoi testi restano sul tuo computer.
-Apre e salva i file Word (DOCX, DOC) con alta compatibilità: pagine, tabelle, note, intestazioni e piè di pagina restano intatti.
-Strumenti per autori: trovare le parole ripetute, obiettivo di scrittura con conteggio, pulizia del testo.
-Controllo ortografico in sette lingue, con il tuo dizionario personale.
-Attacca note ai passaggi del testo. I commenti di Word arrivano come note, e c’è un glossario accanto al testo.
+Scrittura professionale, completamente offline: pagine vere con intestazioni e piè di pagina, note, sommario e sillabazione.
+Apre e salva file Word (DOCX, DOC) con elevata compatibilità: pagine, tabelle, note, intestazioni e piè di pagina restano intatti.
+Strumenti per autori: trovare le parole ripetute, obiettivo di scrittura con conteggio delle parole, pulizia del testo.
+Fissa le note direttamente a passi del testo. I commenti di Word arrivano come note, più un glossario accanto al testo.
+Controllo ortografico e sillabazione in otto lingue, con un dizionario personale.
+Salvataggio automatico con versioni intermedie e macchina del tempo.
+Salva come PDF o come EPUB per e-reader, con un assistente per e-book.
+I tuoi testi restano sul tuo computer: nessun account, nessun cloud, nessuna pubblicità.
 18 combinazioni di colori, modalità concentrazione e vista lettura: crea il tuo spazio di scrittura.
-Salvataggio automatico con versioni intermedie e cronologia.
-Salva in PDF o in EPUB per e-reader, con assistente e-book.
-Tabelle con stili, sommario e intestazioni e piè di pagina personalizzati.
-Anche OpenDocument (ODT) e RTF; interfaccia e guida in sette lingue.
+Anche OpenDocument (ODT) e RTF; interfaccia e guida in otto lingue. Gratuito, senza abbonamento.
 
 
 --- Termini di ricerca ---------------------------------------
@@ -403,40 +383,36 @@ POLSKI  (pl-PL)
 
 --- Opis -----------------------------------------------------
 
-PureQuill Writer to darmowy edytor tekstu, który działa całkowicie offline. Bez konta, bez subskrypcji, bez chmury: twoje teksty zostają na twoim komputerze. Otwiera i zapisuje pliki Word z wysoką zgodnością – strony, tabele, przypisy, nagłówki i stopki pozostają nienaruszone.
+PureQuill Writer to profesjonalny edytor tekstu, który działa całkowicie offline. Piszesz na prawdziwych stronach, takich, jakie wychodzą z drukarki: z formatem strony, nagłówkami i stopkami, przypisami, spisem treści i dzieleniem wyrazów.
 
-Stworzony dla wszystkich, którzy piszą długie teksty: powieść, pracę dyplomową, raport. PureQuill ma narzędzia, których zwykłe edytory tekstu nie mają: panel pokazujący powtórzenia słów, cel pisania z licznikiem słów oraz czyszczenie podwójnych spacji i pustych akapitów. Do tego sprawdzanie pisowni w siedmiu językach.
+Otwiera i zapisuje pliki Word z wysoką zgodnością: strony, tabele, przypisy, nagłówki i stopki pozostają nienaruszone. Czyta i zapisuje także OpenDocument (ODT) i RTF.
 
-Notatki przypinasz bezpośrednio do fragmentów tekstu, a komentarze z Worda trafiają do notatek. Glosariusz trzyma nazwy i pojęcia obok tekstu.
+Stworzony dla wszystkich, którzy piszą długie teksty: powieść, pracę dyplomową, raport. PureQuill ma do tego narzędzia, których nie mają zwykłe edytory: panel pokazujący powtórzenia słów, cel pisania z licznikiem słów oraz czyszczenie podwójnych spacji i pustych akapitów. Notatki przypinasz bezpośrednio do fragmentów tekstu, komentarze z Worda trafiają jako notatki, a słowniczek trzyma nazwy i pojęcia obok tekstu. Sprawdzanie pisowni obejmuje osiem języków.
 
-Urządź swoje miejsce do pisania: 18 schematów kolorów, tryb skupienia i widok czytania.
+Gotowe teksty zapisujesz jako plik Word, jako PDF lub jako EPUB na czytniki. Praca zapisuje się na bieżąco, z wersjami pośrednimi i wehikułem czasu, który przywraca każdą wcześniejszą wersję. Urządź swoje miejsce do pisania: 18 schematów kolorów, tryb skupienia i widok czytania.
 
-Gotowe teksty zapiszesz jako plik Word, PDF lub EPUB na czytniki. Zapis odbywa się na bieżąco, z wersjami pośrednimi i historią.
+Twoje teksty zostają na Twoim komputerze. Bez konta, bez chmury, bez reklam i bez zbierania danych o Tobie. Sześć słowników jest w programie; niemiecki i turecki są pobierane jednorazowo z suvantra.eu przy pierwszym użyciu i potem zostają na komputerze.
 
-Bez reklam i bez zbierania danych o tobie. Sześć słowników jest w programie. Ze względów licencyjnych niemiecki jest pobierany jednorazowo z suvantra.eu przy pierwszym użyciu, a potem zostaje na komputerze.
-
-Ta wersja PureQuill Writer jest bezpłatna i taka pozostanie. Bez okresu próbnego, bez daty wygaśnięcia, bez funkcji ukrytych za opłatą.
-
-Jeśli ci pomaga, nam pomagają dwie rzeczy: opinia tutaj w Store i słowo do kogoś, kto pisze. Płatna edycja Pro jest planowana jako osobny program — ta pozostaje bez zmian. Wszystko o PureQuill Writer znajdziesz na suvantra.eu.
+PureQuill Writer jest bezpłatny, bez subskrypcji i bez okresu próbnego. Jeśli Ci pomaga, bardzo ucieszy nas ocena tutaj w Sklepie. Wszystko o PureQuill Writer znajdziesz na suvantra.eu.
 
 
 --- Krótki opis ----------------------------------------------
 
-Darmowy edytor tekstu, który działa całkowicie offline. Otwiera i zapisuje pliki Word z wysoką zgodnością, z narzędziami dla autorów (powtórzenia słów, cel pisania, czyszczenie tekstu) i sprawdzaniem pisowni w siedmiu językach. Bez konta, bez subskrypcji.
+Profesjonalny edytor tekstu, który działa całkowicie offline. Otwiera i zapisuje pliki Word z wysoką zgodnością, z narzędziami dla autorów (powtórzenia słów, cel pisania, czyszczenie tekstu), dzieleniem wyrazów i sprawdzaniem pisowni w ośmiu językach. Bez konta, bezpłatny.
 
 
 --- Funkcje --------------------------------------------------
 
-Darmowy i całkowicie offline: bez konta, bez subskrypcji, bez chmury. Twoje teksty zostają na twoim komputerze.
+Profesjonalne pisanie, całkowicie offline: prawdziwe strony z nagłówkami i stopkami, przypisami, spisem treści i dzieleniem wyrazów.
 Otwiera i zapisuje pliki Word (DOCX, DOC) z wysoką zgodnością: strony, tabele, przypisy, nagłówki i stopki pozostają nienaruszone.
-Narzędzia dla autorów: wyszukiwanie powtórzeń słów, cel pisania z licznikiem słów, czyszczenie tekstu.
-Sprawdzanie pisowni w siedmiu językach, z własnym słownikiem.
-Przypinaj notatki do fragmentów tekstu. Komentarze z Worda trafiają do notatek, a obok tekstu jest glosariusz.
+Narzędzia dla autorów: wyszukiwanie powtórzeń, cel pisania z licznikiem słów, czyszczenie tekstu.
+Przypinaj notatki bezpośrednio do fragmentów tekstu. Komentarze z Worda trafiają jako notatki, do tego słowniczek obok tekstu.
+Sprawdzanie pisowni i dzielenie wyrazów w ośmiu językach, z własnym słownikiem.
+Automatyczne zapisywanie z wersjami pośrednimi i wehikułem czasu.
+Zapis do PDF lub EPUB na czytniki, z kreatorem e-booka.
+Twoje teksty zostają na Twoim komputerze: bez konta, bez chmury, bez reklam.
 18 schematów kolorów, tryb skupienia i widok czytania: urządź swoje miejsce do pisania.
-Automatyczny zapis z wersjami pośrednimi i historią.
-Zapis jako PDF lub EPUB na czytniki, z asystentem e-booka.
-Tabele ze stylami, spis treści oraz własne nagłówki i stopki.
-Także OpenDocument (ODT) i RTF; interfejs i pomoc w siedmiu językach.
+Także OpenDocument (ODT) i RTF; interfejs i pomoc w ośmiu językach. Bezpłatny, bez subskrypcji.
 
 
 --- Wyszukiwane hasła ----------------------------------------
@@ -468,40 +444,36 @@ PORTUGUÊS (BRASIL)  (pt-BR)
 
 --- Descrição ------------------------------------------------
 
-PureQuill Writer é um editor de texto gratuito que funciona totalmente offline. Sem conta, sem assinatura, sem nuvem: seus textos ficam no seu computador. Ele abre e salva arquivos do Word com alta compatibilidade: páginas, tabelas, notas de rodapé, cabeçalhos e rodapés são preservados.
+PureQuill Writer é um processador de texto profissional que funciona totalmente offline. Você escreve em páginas reais, como elas saem da impressora: com formato de página, cabeçalhos e rodapés, notas de rodapé, sumário e hifenização.
 
-Feito para quem escreve textos longos: romance, TCC, relatório. Para isso, o PureQuill traz ferramentas que os editores de texto comuns não têm: um painel que mostra palavras repetidas, uma meta de escrita com contagem de palavras e uma limpeza de espaços duplos e parágrafos vazios. Além disso, verificação ortográfica em sete idiomas.
+Ele abre e salva arquivos do Word com alta compatibilidade: páginas, tabelas, notas de rodapé, cabeçalhos e rodapés são preservados. Também lê e grava OpenDocument (ODT) e RTF.
 
-Você prende notas diretamente em trechos do texto, e os comentários do Word chegam como notas. Um glossário mantém nomes e termos ao lado do texto.
+Feito para quem escreve textos longos: um romance, uma tese, um relatório. Para isso, o PureQuill traz ferramentas que os processadores de texto comuns não têm: um painel que mostra palavras repetidas, uma meta de escrita com contagem de palavras e uma limpeza de espaços duplos e parágrafos vazios. Você fixa notas diretamente em trechos do texto, os comentários do Word chegam como notas e um glossário mantém nomes e termos ao lado do texto. A verificação ortográfica conhece oito idiomas.
 
-Monte seu espaço de escrita: 18 esquemas de cores, modo foco e modo de leitura.
+Salve os textos prontos como arquivo do Word, como PDF ou como EPUB para leitores digitais. Seu trabalho é salvo continuamente, com versões intermediárias e uma máquina do tempo que traz de volta qualquer versão anterior. Monte seu espaço de escrita: 18 esquemas de cores, modo de foco e modo de leitura.
 
-Salve os textos prontos como arquivo do Word, em PDF ou em EPUB para leitores digitais. Tudo é salvo continuamente, com versões intermediárias e histórico.
+Seus textos ficam no seu computador. Sem conta, sem nuvem, sem anúncios, e nenhum dado sobre você é coletado. Seis dicionários vêm com o aplicativo; o alemão e o turco são baixados uma única vez de suvantra.eu no primeiro uso e depois ficam no seu computador.
 
-Sem anúncios, e nenhum dado sobre você é coletado. Seis dicionários vêm incluídos. Por motivos de licença, o alemão é baixado uma única vez de suvantra.eu no primeiro uso e depois fica no seu computador.
-
-Esta versão do PureQuill Writer é gratuita e continuará gratuita. Sem período de teste, sem data de expiração, sem recursos atrás de um pagamento.
-
-Se ela te ajuda, duas coisas nos ajudam de volta: uma avaliação aqui na Store e um aviso a alguém que escreve. Uma edição Pro paga está planejada como aplicativo separado — esta permanece como está. Tudo sobre o PureQuill Writer está em suvantra.eu.
+O PureQuill Writer é gratuito, sem assinatura e sem período de teste. Se ele ajudar você, uma avaliação aqui na Store nos deixa muito felizes. Tudo sobre o PureQuill Writer está em suvantra.eu.
 
 
 --- Descrição curta ------------------------------------------
 
-Editor de texto gratuito que funciona totalmente offline. Abre e salva arquivos do Word com alta compatibilidade, com ferramentas para autores (palavras repetidas, meta de escrita, limpeza do texto) e verificação ortográfica em sete idiomas. Sem conta, sem assinatura.
+Processador de texto profissional que funciona totalmente offline. Abre e salva arquivos do Word com alta compatibilidade, com ferramentas para escritores (palavras repetidas, meta de escrita, limpeza do texto), hifenização e verificação ortográfica em oito idiomas. Sem conta, gratuito.
 
 
 --- Recursos -------------------------------------------------
 
-Gratuito e totalmente offline: sem conta, sem assinatura, sem nuvem. Seus textos ficam no seu computador.
-Abre e salva arquivos do Word (DOCX, DOC) com alta compatibilidade: páginas, tabelas, notas de rodapé, cabeçalhos e rodapés preservados.
-Ferramentas para autores: encontrar palavras repetidas, meta de escrita com contagem de palavras, limpar o texto.
-Verificação ortográfica em sete idiomas, com seu próprio dicionário.
-Prenda notas em trechos do texto. Comentários do Word chegam como notas, e há um glossário ao lado do texto.
-18 esquemas de cores, modo foco e modo de leitura: monte seu espaço de escrita.
-Salvamento automático com versões intermediárias e histórico.
-Salvar em PDF ou em EPUB para leitores digitais, com assistente de e-book.
-Tabelas com estilos, sumário e cabeçalhos e rodapés próprios.
-Também OpenDocument (ODT) e RTF; interface e ajuda em sete idiomas.
+Escrita profissional, totalmente offline: páginas reais com cabeçalhos e rodapés, notas de rodapé, sumário e hifenização.
+Abre e salva arquivos do Word (DOCX, DOC) com alta compatibilidade: páginas, tabelas, notas, cabeçalhos e rodapés são preservados.
+Ferramentas para escritores: encontrar palavras repetidas, meta de escrita com contagem de palavras, limpeza do texto.
+Fixe notas diretamente em trechos do texto. Os comentários do Word chegam como notas, além de um glossário ao lado do texto.
+Verificação ortográfica e hifenização em oito idiomas, com seu próprio dicionário.
+Salvamento automático com versões intermediárias e máquina do tempo.
+Salve como PDF ou como EPUB para leitores digitais, com assistente de e-book.
+Seus textos ficam no seu computador: sem conta, sem nuvem, sem anúncios.
+18 esquemas de cores, modo de foco e modo de leitura: monte seu espaço de escrita.
+Também OpenDocument (ODT) e RTF; interface e ajuda em oito idiomas. Gratuito, sem assinatura.
 
 
 --- Termos de pesquisa ---------------------------------------
@@ -525,3 +497,64 @@ Encontre palavras repetidas num relance, com a menor distância, para saber onde
 --- Novidades desta versão (1.0.0) ----------------------------
 
 Primeira versão publicada na Microsoft Store. Meta de escrita e repetições em um único painel, verificação ortográfica em sete idiomas (português, alemão, inglês, francês, espanhol, italiano, polonês), interface e ajuda nos mesmos sete idiomas, dezessete esquemas de cores, abertura de DOCX, ODT, RTF, HTML, Markdown e texto, e salvamento como DOCX, EPUB, PDF, HTML, Markdown e texto.
+
+
+################################################################
+TÜRKÇE  (tr-TR)
+################################################################
+
+--- Açıklama -------------------------------------------------
+
+PureQuill Writer, tamamen çevrimdışı çalışan profesyonel bir kelime işlemcidir. Yazıcıdan çıktıkları gibi gerçek sayfalar üzerinde yazarsınız: sayfa biçimi, üst ve alt bilgiler, dipnotlar, içindekiler tablosu ve tireleme ile.
+
+Word dosyalarını yüksek uyumlulukla açar ve kaydeder: sayfalar, tablolar, dipnotlar, üst ve alt bilgiler korunur. OpenDocument (ODT) ve RTF dosyalarını da okur ve yazar.
+
+Uzun metin yazan herkes için yapıldı: roman, tez, rapor. Bunun için PureQuill, sıradan kelime işlemcilerde olmayan araçlar sunar: tekrarlanan sözcükleri gösteren bir panel, sözcük sayacıyla bir yazma hedefi ve çift boşluklarla boş paragraflar için bir temizleme aracı. Notları doğrudan metindeki bölümlere iğnelersiniz, Word'deki yorumlar not olarak gelir ve bir sözlükçe adları ve terimleri metnin yanında tutar. Yazım denetimi Türkçe dahil sekiz dili bilir.
+
+Biten metinleri Word dosyası, PDF ya da e-okuyucular için EPUB olarak kaydedersiniz. Çalışmanız sürekli kaydedilir; ara kayıtlar ve her önceki sürümü geri getiren bir zaman makinesiyle. Yazma alanınızı kendinize göre düzenleyin: 18 renk düzeni, odak modu ve okuma görünümü.
+
+Metinleriniz bilgisayarınızda kalır. Hesap yok, bulut yok, reklam yok ve hakkınızda hiçbir veri toplanmaz. Altı sözlük programla birlikte gelir; Almanca ve Türkçe sözlükler ilk kullanımda suvantra.eu'dan bir kez indirilir ve ardından bilgisayarınızda kalır.
+
+PureQuill Writer ücretsizdir; abonelik ve deneme süresi yoktur. İşinize yararsa, burada Store'da bir değerlendirme bizi çok mutlu eder. PureQuill Writer hakkında her şey suvantra.eu adresinde.
+
+
+--- Kısa açıklama --------------------------------------------
+
+Tamamen çevrimdışı çalışan profesyonel kelime işlemci. Word dosyalarını yüksek uyumlulukla açar ve kaydeder; yazarlar için araçlar (tekrarlanan sözcükler, yazma hedefi, metin temizleme), tireleme ve Türkçe dahil sekiz dilde yazım denetimi sunar. Hesap gerekmez, ücretsiz.
+
+
+--- Ürün özellikleri -----------------------------------------
+
+Profesyonel yazım, tamamen çevrimdışı: üst ve alt bilgili, dipnotlu, içindekiler tablolu ve tirelemeli gerçek sayfalar.
+Word dosyalarını (DOCX, DOC) yüksek uyumlulukla açar ve kaydeder: sayfalar, tablolar, dipnotlar, üst ve alt bilgiler korunur.
+Yazarlar için araçlar: tekrarlanan sözcükleri bulma, sözcük sayacıyla yazma hedefi, metin temizleme.
+Notları doğrudan metindeki bölümlere iğneleyin. Word yorumları not olarak gelir; metnin yanında bir sözlükçe de vardır.
+Türkçe dahil sekiz dilde yazım denetimi ve tireleme, kendi sözlüğünüzle.
+Ara kayıtlar ve zaman makinesiyle otomatik kaydetme.
+PDF olarak ya da e-okuyucular için EPUB olarak kaydetme, e-kitap yardımcısıyla.
+Metinleriniz bilgisayarınızda kalır: hesap yok, bulut yok, reklam yok.
+18 renk düzeni, odak modu ve okuma görünümü: yazma alanınızı kendinize göre düzenleyin.
+OpenDocument (ODT) ve RTF de desteklenir; arayüz ve yardım sekiz dilde. Ücretsiz, abonelik yok.
+
+
+--- Arama terimleri ------------------------------------------
+
+kelime işlemci
+ücretsiz kelime işlemci
+docx
+odt
+yazım denetimi
+tekrarlanan sözcükler
+roman yazma
+
+--- Ekran görüntüsü açıklamaları -----------------------------
+
+Mektuptan romana: ana hat, doğrudan metne iğnelenen notlar ve karakterler ile yerler için bir sözlükçe.
+Zaman makinesi metninizin her önceki sürümünü gösterir ve tek tıkla geri getirir.
+Tekrarlanan sözcükler bir bakışta – en kısa aralıkla, nerede kısaltmanız gerektiğini bilmeniz için.
+18 renk düzeni, açık veya koyu: yazma alanınızı en iyi yazdığınız gibi düzenleyin.
+
+
+--- Bildschirmfotos -------------------------------------------
+
+bilder/screenshots/tr-TR/ — dieselben vier Motive, türkische Oberfläche und Überschrift, 1920×1080 (neu 2026-11-27, Stand 1.7.1).

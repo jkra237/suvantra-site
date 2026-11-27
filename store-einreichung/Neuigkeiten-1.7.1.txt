@@ -1,0 +1,83 @@
+================================================================
+PureQuill Writer 1.7.1 — „Neuigkeiten in dieser Version“
+Partner Center: Store-Angebot › <Sprache> › Neuigkeiten in dieser Version
+Je Sprache den Block zwischen den Linien einfügen.
+================================================================
+
+DEUTSCH  (de-DE)
+----------------------------------------------------------------
+Version 1.7.1
+• Silbentrennung: unter Format › Seite › Silbentrennung je Dokument einschalten. Getrennt wird schon beim Schreiben, Druck, PDF und Vorschau sehen genauso aus. In allen acht Sprachen.
+• „Keine Silbentrennung“ für einzelne Absätze (Format › Absatz…), etwa für ein Zitat in einer anderen Sprache.
+• Die Silbentrennung bleibt beim Speichern als Word, OpenDocument und RTF erhalten und kommt beim Öffnen mit.
+• Neu: Türkisch als achte Sprache – Oberfläche, Hilfe, Rechtschreibprüfung und Silbentrennung. Das türkische Wörterbuch wird beim ersten Prüfen einmalig geladen.
+• Behoben: Die Suche in der Hilfe findet jetzt auch Wörter mit İ und ı.
+
+
+ENGLISH  (en-US)
+----------------------------------------------------------------
+Version 1.7.1
+• Hyphenation: switch it on per document under Format › Page › Hyphenation. Words are hyphenated while you write, and print, PDF and preview look exactly the same. In all eight languages.
+• "Don't hyphenate" for single paragraphs (Format › Paragraph…), for example for a quotation in another language.
+• Hyphenation is kept when saving as Word, OpenDocument and RTF, and comes along when opening them.
+• New: Turkish as the eighth language – interface, help, spell checking and hyphenation. The Turkish dictionary is downloaded once on the first check.
+• Fixed: searching the help now also finds words with İ and ı.
+
+
+FRANÇAIS  (fr-FR)
+----------------------------------------------------------------
+Version 1.7.1
+• Coupure des mots : à activer par document sous Format › Page › Coupure des mots. Les mots sont coupés dès la saisie, et l’impression, le PDF et l’aperçu sont identiques. Dans les huit langues.
+• « Pas de coupure de mots » pour un paragraphe (Format › Paragraphe…), par exemple pour une citation dans une autre langue.
+• La coupure des mots est conservée à l’enregistrement en Word, OpenDocument et RTF, et reprise à l’ouverture.
+• Nouveau : le turc comme huitième langue – interface, aide, correcteur orthographique et coupure des mots. Le dictionnaire turc est téléchargé une seule fois à la première vérification.
+• Corrigé : la recherche dans l’aide trouve désormais aussi les mots avec İ et ı.
+
+
+ESPAÑOL  (es-ES)
+----------------------------------------------------------------
+Version 1.7.1
+• Separación silábica: actívala por documento en Formato › Página › Separación silábica. Las palabras se dividen mientras escribes, y la impresión, el PDF y la vista previa se ven exactamente igual. En los ocho idiomas.
+• «No dividir con guiones» para párrafos sueltos (Formato › Párrafo…), por ejemplo para una cita en otro idioma.
+• La separación silábica se conserva al guardar como Word, OpenDocument y RTF, y se mantiene al abrirlos.
+• Nuevo: el turco como octavo idioma – interfaz, ayuda, corrector ortográfico y separación silábica. El diccionario turco se descarga una sola vez en la primera revisión.
+• Corregido: la búsqueda en la ayuda ahora también encuentra palabras con İ e ı.
+
+
+ITALIANO  (it-IT)
+----------------------------------------------------------------
+Version 1.7.1
+• Sillabazione: attivala per documento da Formato › Pagina › Sillabazione. Le parole vengono sillabate già mentre scrivi, e stampa, PDF e anteprima appaiono identici. In tutte e otto le lingue.
+• «Non sillabare» per singoli paragrafi (Formato › Paragrafo…), ad esempio per una citazione in un’altra lingua.
+• La sillabazione viene mantenuta salvando in Word, OpenDocument e RTF, e ripresa all’apertura.
+• Novità: il turco come ottava lingua – interfaccia, guida, controllo ortografico e sillabazione. Il dizionario turco viene scaricato una sola volta al primo controllo.
+• Corretto: la ricerca nella guida trova ora anche le parole con İ e ı.
+
+
+POLSKI  (pl-PL)
+----------------------------------------------------------------
+Version 1.7.1
+• Dzielenie wyrazów: włącz je dla dokumentu w menu Format › Strona › Dzielenie wyrazów. Wyrazy są dzielone już podczas pisania, a wydruk, PDF i podgląd wyglądają dokładnie tak samo. We wszystkich ośmiu językach.
+• „Nie dziel wyrazów” dla pojedynczych akapitów (Format › Akapit…), na przykład dla cytatu w innym języku.
+• Dzielenie wyrazów zostaje zachowane przy zapisie do Worda, OpenDocument i RTF, a przy otwieraniu jest wczytywane.
+• Nowość: turecki jako ósmy język – interfejs, pomoc, sprawdzanie pisowni i dzielenie wyrazów. Słownik turecki jest pobierany jednorazowo przy pierwszym sprawdzaniu.
+• Poprawione: wyszukiwanie w pomocy znajduje teraz także słowa z İ i ı.
+
+
+PORTUGUÊS (BRASIL)  (pt-BR)
+----------------------------------------------------------------
+Version 1.7.1
+• Hifenização: ative por documento em Formato › Página › Hifenização. As palavras são hifenizadas já durante a escrita, e impressão, PDF e visualização ficam exatamente iguais. Nos oito idiomas.
+• "Não hifenizar" para parágrafos isolados (Formato › Parágrafo…), por exemplo para uma citação em outro idioma.
+• A hifenização é mantida ao salvar como Word, OpenDocument e RTF, e volta ao abrir esses arquivos.
+• Novo: turco como oitavo idioma – interface, ajuda, verificação ortográfica e hifenização. O dicionário turco é baixado uma única vez na primeira verificação.
+• Corrigido: a busca na ajuda agora também encontra palavras com İ e ı.
+
+
+TÜRKÇE  (tr-TR)
+----------------------------------------------------------------
+Version 1.7.1
+• PureQuill Writer artık Türkçe: arayüz, yardım, yazım denetimi ve tireleme. Türkçe sözlük ilk denetimde bir kez indirilir ve sonra bilgisayarınızda kalır.
+• Tireleme: Biçim › Sayfa › Tireleme altında belge başına açın. Sözcükler yazarken tirelenir; baskı, PDF ve önizleme tıpatıp aynı görünür. Sekiz dilin hepsinde.
+• Tek tek paragraflar için “Tireleme yapma” (Biçim › Paragraf…), örneğin başka dildeki bir alıntı için.
+• Tireleme Word, OpenDocument ve RTF olarak kaydederken korunur ve açarken geri gelir.

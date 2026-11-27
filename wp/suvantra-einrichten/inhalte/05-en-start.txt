@@ -37,7 +37,7 @@
           <h3>PureQuill Writer</h3>
           <p>Free word processor that works completely offline. Opens and saves Word
              files with high compatibility, with a time machine for earlier versions,
-             notes pinned to the text, repeated words and spell checking in seven languages.</p>
+             notes pinned to the text, repeated words and spell checking in eight languages.</p>
         <span class="mehr">See PureQuill Writer →</span>
 </a>
         <a class="karte k-rp" href="/rewrite-pdf/">

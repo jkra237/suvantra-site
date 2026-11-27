@@ -3,6 +3,43 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:heading -->
+<h2 class="wp-block-heading">Version 1.7.1</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className":"klein"} -->
+<p class="klein">November 2026</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">New</h3>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Hyphenation: switch it on per document under Format › Page › Hyphenation. Words are hyphenated while you write, and print, PDF and print preview look exactly the same. In all eight languages, following the spelling language.</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>“Don’t hyphenate” for single paragraphs (Format › Paragraph…), for example for a quotation in another language.</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Hyphenation is kept when saving as Word, OpenDocument and RTF, and read back when opening them.</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Turkish as the eighth language: interface, help, spell checking and hyphenation. The Turkish dictionary is downloaded once on the first check and then stays on your computer.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Fixed</h3>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Searching the help and the command palette now finds words with İ and ı regardless of case.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading -->
 <h2 class="wp-block-heading">Version 1.6.2</h2>
 <!-- /wp:heading -->
 
