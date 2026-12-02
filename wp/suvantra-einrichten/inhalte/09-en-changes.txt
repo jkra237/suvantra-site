@@ -3,6 +3,36 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:heading -->
+<h2 class="wp-block-heading">Version 1.7.2</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className":"klein"} -->
+<p class="klein">December 2026</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Fixed</h3>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>A table row longer than a page now splits across pages as in Word. Before, a long list pasted into a cell ran under the footer and the gap between pages, and the text was hidden there. Print and PDF break at the same places as the screen.</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Heading 1–4, Title and Subtitle always get their full size. Text pasted from a web page kept its own font size and the heading stayed small.</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>A list item turned into a heading now leaves the list cleanly; several selected paragraphs each become a heading instead of one heading with line breaks.</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Lists: Backspace at the start of an item and Enter in an empty sub-item behave as in Word, and Ctrl+Z undoes every step. Matching bulleted lists join without a gap.</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Selected empty table cells are now clearly highlighted, not just shown as thin lines.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading -->
 <h2 class="wp-block-heading">Version 1.7.1</h2>
 <!-- /wp:heading -->
 

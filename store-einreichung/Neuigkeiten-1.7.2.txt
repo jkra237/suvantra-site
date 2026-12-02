@@ -1,0 +1,76 @@
+================================================================
+PureQuill Writer 1.7.2 — „Neuigkeiten in dieser Version“
+Partner Center: Store-Angebot › <Sprache> › Neuigkeiten in dieser Version
+Je Sprache den Block zwischen den Linien einfügen.
+================================================================
+
+DEUTSCH  (de-DE)
+----------------------------------------------------------------
+Version 1.7.2
+• Tabellen: Eine Zeile, die länger als eine Seite ist, wird jetzt wie in Word über die Seiten geteilt – kein Text mehr unter der Fußzeile, Druck und PDF stimmen mit der Ansicht überein.
+• Überschriften: „Überschrift 1–4“, Titel und Untertitel bekommen immer ihre volle Größe, auch bei eingefügtem Text. Listenpunkte und mehrere markierte Absätze werden sauber zu Überschriften.
+• Listen: Enter und Rücktaste verhalten sich wie in Word, Strg+Z nimmt jeden Schritt zurück, gleiche Aufzählungen schließen ohne Lücke aneinander an.
+• Markierte leere Tabellenzellen sind jetzt deutlich hervorgehoben.
+
+
+ENGLISH  (en-US)
+----------------------------------------------------------------
+Version 1.7.2
+• Tables: a row longer than a page now splits across pages as in Word – no more text hidden under the footer, and print and PDF match the screen.
+• Headings: Heading 1–4, Title and Subtitle always get their full size, even with pasted text. List items and several selected paragraphs turn into headings cleanly.
+• Lists: Enter and Backspace behave as in Word, Ctrl+Z undoes every step, and matching bulleted lists join without a gap.
+• Selected empty table cells are now clearly highlighted.
+
+
+FRANÇAIS  (fr-FR)
+----------------------------------------------------------------
+Version 1.7.2
+• Tableaux : une ligne plus longue qu’une page se répartit désormais sur plusieurs pages comme dans Word – plus de texte caché sous le pied de page, l’impression et le PDF correspondent à l’écran.
+• Titres : Titre 1 à 4, Titre et Sous-titre prennent toujours leur taille complète, même avec du texte collé. Les éléments de liste et plusieurs paragraphes sélectionnés deviennent proprement des titres.
+• Listes : Entrée et Retour arrière se comportent comme dans Word, Ctrl+Z annule chaque étape, et les listes à puces identiques se suivent sans écart.
+• Les cellules vides sélectionnées sont maintenant nettement mises en évidence.
+
+
+ESPAÑOL  (es-ES)
+----------------------------------------------------------------
+Version 1.7.2
+• Tablas: una fila más larga que una página ahora se divide entre páginas como en Word; ya no queda texto oculto bajo el pie de página, y la impresión y el PDF coinciden con la pantalla.
+• Títulos: Título 1 a 4, Título y Subtítulo reciben siempre su tamaño completo, también con texto pegado. Los elementos de lista y varios párrafos seleccionados se convierten en títulos sin problemas.
+• Listas: Intro y Retroceso funcionan como en Word, Ctrl+Z deshace cada paso y las listas con viñetas iguales se unen sin hueco.
+• Las celdas vacías seleccionadas ahora se resaltan con claridad.
+
+
+ITALIANO  (it-IT)
+----------------------------------------------------------------
+Version 1.7.2
+• Tabelle: una riga più lunga di una pagina ora si divide tra le pagine come in Word – niente più testo nascosto sotto il piè di pagina, stampa e PDF corrispondono allo schermo.
+• Titoli: Titolo 1–4, Titolo e Sottotitolo ricevono sempre la loro dimensione piena, anche con testo incollato. Elementi di elenco e più paragrafi selezionati diventano titoli in modo pulito.
+• Elenchi: Invio e Backspace si comportano come in Word, Ctrl+Z annulla ogni passaggio, e gli elenchi puntati uguali si uniscono senza spazio.
+• Le celle vuote selezionate ora sono evidenziate in modo chiaro.
+
+
+POLSKI  (pl-PL)
+----------------------------------------------------------------
+Version 1.7.2
+• Tabele: wiersz dłuższy niż strona dzieli się teraz między strony jak w Wordzie – tekst nie znika już pod stopką, a wydruk i PDF zgadzają się z widokiem.
+• Nagłówki: Nagłówek 1–4, Tytuł i Podtytuł zawsze mają pełny rozmiar, także przy wklejonym tekście. Punkty listy i kilka zaznaczonych akapitów poprawnie zamieniają się w nagłówki.
+• Listy: Enter i Backspace działają jak w Wordzie, Ctrl+Z cofa każdy krok, a jednakowe listy punktowane łączą się bez przerwy.
+• Zaznaczone puste komórki tabeli są teraz wyraźnie wyróżnione.
+
+
+PORTUGUÊS (BRASIL)  (pt-BR)
+----------------------------------------------------------------
+Version 1.7.2
+• Tabelas: uma linha maior que uma página agora se divide entre as páginas como no Word – nenhum texto fica escondido sob o rodapé, e impressão e PDF batem com a tela.
+• Títulos: Título 1 a 4, Título e Subtítulo sempre recebem o tamanho completo, também com texto colado. Itens de lista e vários parágrafos selecionados viram títulos corretamente.
+• Listas: Enter e Backspace funcionam como no Word, Ctrl+Z desfaz cada passo e listas com marcadores iguais se juntam sem espaço.
+• Células vazias selecionadas agora ficam claramente destacadas.
+
+
+TÜRKÇE  (tr-TR)
+----------------------------------------------------------------
+Version 1.7.2
+• Tablolar: bir sayfadan uzun bir satır artık Word'deki gibi sayfalara bölünüyor – alt bilginin altında metin kaybolmuyor, baskı ve PDF ekranla aynı.
+• Başlıklar: Başlık 1–4, Başlık ve Alt başlık, yapıştırılmış metinde bile her zaman tam boyutlarını alıyor. Liste maddeleri ve seçili birden çok paragraf düzgün şekilde başlığa dönüşüyor.
+• Listeler: Enter ve Geri tuşu Word'deki gibi çalışıyor, Ctrl+Z her adımı geri alıyor ve aynı madde işaretli listeler boşluksuz birleşiyor.
+• Seçili boş tablo hücreleri artık belirgin şekilde vurgulanıyor.
